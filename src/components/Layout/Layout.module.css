@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+   background-color: #1b1b1b;
+  position: relative;
+  overflow: hidden;
+}
+
+.container::before,
+.container::after {
+  content: "";
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.3;
+  pointer-events: none;
+  animation: neonMove1 10s infinite alternate;
+}
+
+.container::before {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(58,255,104,1) 0%, rgba(58,255,104,0) 60%);
+  top: 20%;
+  left: 15%;
+}
+
+.container::after {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(255,58,230,1) 0%, rgba(255,58,230,0) 60%);
+  bottom: 20%;
+  right: 15%;
+  animation: neonMove2 10s infinite alternate;
+}
+
+@keyframes neonMove1 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-10px, -10px) scale(1.1); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes neonMove2 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(10px, 10px) scale(0.9); }
+  100% { transform: translate(0, 0) scale(1); }
+}

@@ -1,0 +1,90 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-image: url('/images/headerback.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: #347918;
+  color: #FFFFF0;
+  padding: 1rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.headerContent {
+  position: relative;
+  z-index: 2;
+}
+
+.headerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1024px;
+  margin: 0 auto;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 8rem;
+}
+
+.navListLeft, .navListRight {
+  display: flex;
+  
+  gap: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.logoContainerCentered {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.navListLeft {
+  justify-content: flex-start;
+}
+
+.navListRight {
+  justify-content: flex-end;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo {
+  margin: 0;
+}
+
+.logo img {
+  width:12rem;
+  /* height: 35%; */
+  display: block;
+}
+
+
+.navList {
+    display: flex;
+    gap: 1rem;
+}
